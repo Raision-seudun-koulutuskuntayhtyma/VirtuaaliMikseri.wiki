@@ -25,9 +25,15 @@ Asetusten tekemisen jälkeen kannattaa vielä katsoa äänilaitteiden luettelo `
 
 ![Virtuaaliset äänilaitteet](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/VirtuaalisetAanilaitteet4.png)
 
-Kuvassa virtuaalisia tuloja ja lähtöjä on 3. VoiceMeeter Banana pystyy käyttämään niistä kuitenkin vain kahta. `VAIO3` -tulot ja -lähdöt ovat käytettävissä vain Potato-versiossa. Lisäksi voidaan ottaa käyttöön ns. virtuaalikaapeleita (Virtual Cable), joiden avulla voidaan kytkeä virtuaalisia äänilaitteita myös todellisten laitteiden tuloihin. Jos virtuaalikaapeleita on asennettu, ne näkyvät myös laitelistassa. `Äänilaitteiden ohjaus`-painikkeen avulla pääsee määrittelemään käyttöjärjestelmän oletuslaiteet. Toiminto avaa ohjauspaneelin äänilaiteasetukset:
+Kuvassa virtuaalisia tuloja ja lähtöjä on 3. VoiceMeeter Banana pystyy käyttämään niistä kuitenkin vain kahta. `VAIO3` -tulot ja -lähdöt ovat käytettävissä vain Potato-versiossa. Lisäksi voidaan ottaa käyttöön ns. virtuaalikaapeleita (Virtual Cable), joiden avulla voidaan kytkeä virtuaalisia äänilaitteita myös todellisten laitteiden tuloihin. Jos virtuaalikaapeleita on asennettu, ne näkyvät myös laitelistassa. `Äänen ohjauspaneeli`-linkin avulla pääsee määrittelemään käyttöjärjestelmän oletuslaiteet. Toiminto avaa ohjauspaneelin äänilaiteasetukset:
 
 ![Oletuslaitteiden määrittely](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Oletuslaitteet.png)
+
+Kun virtuaalimikserin ensimmäinen ulostulo `VoiceMeeter Output` on asetettu tallennuksen oletukseksi ja ensimmäinen sisääntulo on `VoiceMeeter Input` on määritelty toiston oletukseksi, voidaan määritellä käytössä olevien ohjelmien lähtöjä ja tuloja `Äänten lisäasetuksissa`:
+
+![Eri sovellusten ääniasetuksia](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/SovellustenAaniasetuksetpng.png)
+
+Tausta- ja muiden hälyäänien vuoksi mikrofonilähdön äänitasoa joudutaan yleensä pienentämään voimakkaasti. Vastaavasti ulostulossa äänitasoa kasvatetaan vastaavasti. Jotta järjestelmä-äänet eivät rikkoisi tärykalvoja, niiden tasoa on syytä laskea huomattavasti. Edellisessä kuvassa niitä vaimennettiin 100 %:sta 35%:in. Tämä asetus on syytä testata käytännössä, jotta järjestelmä äänet eivät olisi liian voimakkaita monitorointikuulokkeissa tai itse striimissä.
 
 # Tulojen ja lähtöjen käyttöönotto
 Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siitä, mitä fyysisiä laitteita käytetään ja mitkä sovellukset vaativat virtuaalisten tulojen tai lähtöjen käyttämistä. Suunnitelman voi tehdä perinteisesti kynällä ja paperilla. Seuraavassa kuvassa on suunniteltu mikserin käyttämistä Teams-kokousten äänen laadun parantamiseen. Harmaalla värillä on piirretty Teams-sovelluksessa tarvittavat laitteet: mikrofoni ja kuulokkeet. Niiden fyysiset vastineet on piirretty ja kytketty mikserin liitäntöihin. Tarvittavat virtuaaliset kanavat on kytketty Teams-ohjelman äänituloihin ja -lähtöihin. 
