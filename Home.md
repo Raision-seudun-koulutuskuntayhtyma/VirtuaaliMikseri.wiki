@@ -33,7 +33,9 @@ Kun virtuaalimikserin ensimmäinen ulostulo `VoiceMeeter Output` on asetettu tal
 
 ![Eri sovellusten ääniasetuksia](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/SovellustenAaniasetuksetpng.png)
 
-Tausta- ja muiden hälyäänien vuoksi mikrofonilähdön äänitasoa joudutaan yleensä pienentämään voimakkaasti. Vastaavasti ulostulossa äänitasoa kasvatetaan vastaavasti. Jotta järjestelmä-äänet eivät rikkoisi tärykalvoja, niiden tasoa on syytä laskea huomattavasti. Edellisessä kuvassa niitä vaimennettiin 100 %:sta 35%:in. Tämä asetus on syytä testata käytännössä, jotta järjestelmä äänet eivät olisi liian voimakkaita monitorointikuulokkeissa tai itse striimissä.
+`Tietoliikenneyhteydet`-välilehdeltä kannattaa kytkeä pois käyttöjärjestelmän automaattiset äänenvoimakkuussäädöt valitsemalla vaihtoehto `Älä tee mitään`.
+
+Tausta- ja muiden hälyäänien vuoksi mikrofonilähdön äänitasoa joudutaan yleensä pienentämään voimakkaasti. Ulostulossa äänitasoa kasvatetaan vastaavasti. Jotta järjestelmä-äänet eivät rikkoisi tärykalvoja, niiden tasoa on syytä laskea huomattavasti. Edellisessä kuvassa niitä vaimennettiin 100 %:sta 35%:in. Tämä asetus on syytä testata käytännössä, jotta järjestelmä äänet eivät olisi liian voimakkaita monitorointikuulokkeissa tai itse tallenteessa.
 
 # Tulojen ja lähtöjen käyttöönotto
 Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siitä, mitä fyysisiä laitteita käytetään ja mitkä sovellukset vaativat virtuaalisten tulojen tai lähtöjen käyttämistä. Suunnitelman voi tehdä perinteisesti kynällä ja paperilla. Seuraavassa kuvassa on suunniteltu mikserin käyttämistä Teams-kokousten äänen laadun parantamiseen. Harmaalla värillä on piirretty Teams-sovelluksessa tarvittavat laitteet: mikrofoni ja kuulokkeet. Niiden fyysiset vastineet on piirretty ja kytketty mikserin liitäntöihin. Tarvittavat virtuaaliset kanavat on kytketty Teams-ohjelman äänituloihin ja -lähtöihin. 
