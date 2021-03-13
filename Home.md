@@ -56,6 +56,8 @@ Virtuaalisia tuloja ovat ohjelmista saatavat äänet, jotka tuodaan sisään kan
 
 ![Virtuaalikanvan asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Virtuaalikanava.png)
 
+Tulon virtuaalitulon nimi, näytteistystaajuus ja puskurin koko (1) näkyvät tulolle annetun nimen alapuolella. Ekvalisaattorin korkeita ääniä voidaan korostaa tai vaimentaa `Treble`-säätimellä (2), keskiääniä säätimellä (3) ja bassoja `Bass`-säätimellä (4). Vahvistus näkyy säätimen vieressä punaisella ja vaimennus vihreällä. Yksikkönä on desibelit (dB). Stereon tilavaikutelmaa säädetään siirtämällä punaista pistettä tilanäytössä (5) ja muutoksia voi seurata 6-kanvaisesta pylväsnäytöstä (6). Sisään tulevan äänen pääsäätimellä (7) äänen taso säädetään sopivaksi, jotta se voidaan reitittää sekä monitorointikuulokkeisiin että virtuaalilähtöihin. Sen avulla myös tehdään ääni-inserttien vaatimat vaimennukset ja korostukset. Säätimessä näkyy vahvistus tai vaimennus desibeleinä. `MC`-painikkeella (8) vaimennetaan monikanavaisen stereon keskiäänet esim. Dolby 5.1 tai 7.1 äänivirrasta. Laulunääniä voidaan suodattaa käyttämällä `Karaoke`-painiketta (9), josta saadaan useampia vaihtoehtoja ihmisäänen poistamiseen syötteestä.
+
 Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siitä, mitä fyysisiä laitteita käytetään ja mitkä sovellukset vaativat virtuaalisten tulojen tai lähtöjen käyttämistä. Suunnitelman voi tehdä perinteisesti kynällä ja paperilla. Seuraavassa kuvassa on suunniteltu mikserin käyttämistä Teams-kokousten äänen laadun parantamiseen. Harmaalla värillä on piirretty Teams-sovelluksessa tarvittavat laitteet: mikrofoni ja kuulokkeet. Niiden fyysiset vastineet on piirretty ja kytketty mikserin liitäntöihin. Tarvittavat virtuaaliset kanavat on kytketty Teams-ohjelman äänituloihin ja -lähtöihin. 
 
 ![Suunnitelma tulojen ja lähtöjen käytöstä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Suunnitelma.png)
@@ -63,3 +65,6 @@ Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siit
 # Äänen reitittäminen
 
 # Äänen säätäminen
+
+# Virallinen dokumentaatio
+Perusasiat selviävät parhaiten [VoiceMeeter-manuaalista](https://vb-audio.com/Voicemeeter/Voicemeeter_UserManual.pdf), muiden versioiden manuaaleissa on pääsääntöisesti versioon liittyviä ohjeita. Versiokohtaiset manuaalit löytyvät lataussivuilta.
