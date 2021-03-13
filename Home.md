@@ -3,11 +3,17 @@
 # Windows äänilähtöjen ja tulojen oletukset
 Soveluksen asentamisen ja koneen uudelleenkäynnistämisen jälkeen määritellään oletusäänilaitteet ja niiden asetukset. Asetukset löytyvät käynnistysvalikosta: `Asetukset` - `Järjestelmä` - `Ääni`. 
 
+Virtuaalimikserin ulostulot ovat tietokoneen sisääntuloja (mikrofoni) ja virtuaalimikserin sisääntuloihin kytketään tietokoneen ulostulot (kaiuttimiet). Tämä saattaa alussa vaikuttaa hämmentävältä, mutta jos virtuaalimikseriä ajattelee tietokoneen ulkopuolella olevana fyysisenä laitteena, tulot ja lähdöt ovat silloin loogisia: mikserin sisääntulo kytketään tietokoneen ulostuloon.
+
 ![Windows-ääniasetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/WinAsetukset.png)
 
 Äänilähdöksi (kaiuttimeksi) määritellään `VoiceMeeter`-virtuaalimikserin sisääntulo `VoiceMeeter Input`
 
 ![Äänilähtöjen asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Aani_Lahto.png)
+
+Vastaavasti äänitulojen asetuksiin määritellään `VoiceMeeter Output`.
+
+![Tietokoneen äänitulojen määritys](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Aani_Syote.png)
 
 # Tulojen ja lähtöjen käyttöönotto
 Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siitä, mitä fyysisiä laitteita käytetään ja mitkä sovellukset vaativat virtuaalisten tulojen tai lähtöjen käyttämistä. Suunnitelman voi tehdä perinteisesti kynällä ja paperilla. Seuraavassa kuvassa on suunniteltu mikserin käyttämistä Teams-kokousten äänen laadun parantamiseen. Harmaalla värillä on piirretty Teams-sovelluksessa tarvittavat laitteet: mikrofoni ja kuulokkeet. Niiden fyysiset vastineet on piirretty ja kytketty mikserin liitäntöihin. Tarvittavat virtuaaliset kanavat on kytketty Teams-ohjelman äänituloihin ja -lähtöihin. 
