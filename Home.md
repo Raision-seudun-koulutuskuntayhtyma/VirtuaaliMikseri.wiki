@@ -1,7 +1,13 @@
+![VoiceMeeter-sovelluksen pääikkuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/voicemeeterpro.png)
 # Asentaminen
+Sovellus ladataan osoitteesta [https://vb-audio.com/Voicemeeter/](https://vb-audio.com/Voicemeeter/). Sivun yläosan välilehdiltä valitaan haluttu versio: perusverio `VoiceMeeter` soveltuu hyvin yksittäisen mikrofonin äänen korjaamiseen, `Banana`-version soveltuu esim. kokoustilan mikrofonin ja yhden tai kahden sovelluksen äänen säätämiseen ja `Potato`-versio on striimaajan tai videoiden tekijän työkalu. Järeämmät versiot sisältävät aina myös pienempien versioiden toiminnot ja käyttöliittymät. Latauksen jälkeen asennusohjelma suoritetaan järjestelmänvalvojan oikeuksin (Run as Administrator). Asennuksen jälkeen tietokone on käynnistettävä uudelleen, jotta ohjelmiston mukana tulevat laiteajurit saadaan käyttöön.
+## Sovelluksen asetukset
+Sovelluksen avulla hallitaan äänitulojen ja -lähtöjen ominaisuuksia. Tästä syystä se kannattaa lisätä `System Tray`:n työkaluvalikoimaan ja käynnistää sovellus koneen käynnistämisen yhteydessä (1). Säätöjä tehtäessä tai striimattaessa käyttöliittymä kannattaa pitää aina näkyvissä. Valikosta voidaan tarvittaessa käynnistää audiomoottori uudelleen (2), jos ääneen tulee häiriöitä, esim. jonkin laajennuksen käyttämisen myötä. Ohjelman voi sulkea (3), jolloin tehdyt säädöt eivät enää vaikuta sovellusten ääniasetuksiin. Laajennusten, kuten `VST plugin`-isännän, vaatimat konfiguraatiot sekä näytteistystaajuuksien ja puskureiden asetukset löytyvät järjestelmäasetuksista (4).
+
+![VoiceMeeter-valikko](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/MenuValikko.png)
 
 # Windows äänilähtöjen ja tulojen oletukset
-Soveluksen asentamisen ja koneen uudelleenkäynnistämisen jälkeen määritellään oletusäänilaitteet ja niiden asetukset. Asetukset löytyvät käynnistysvalikosta: `Asetukset` - `Järjestelmä` - `Ääni`. 
+Sovelluksen asentamisen ja koneen uudelleenkäynnistämisen jälkeen määritellään oletusäänilaitteet ja niiden asetukset. Asetukset löytyvät käynnistysvalikosta: `Asetukset` - `Järjestelmä` - `Ääni`. 
 
 Virtuaalimikserin ulostulot ovat tietokoneen sisääntuloja (mikrofoni) ja virtuaalimikserin sisääntuloihin kytketään tietokoneen ulostulot (kaiuttimiet). Tämä saattaa alussa vaikuttaa hämmentävältä, mutta jos virtuaalimikseriä ajattelee tietokoneen ulkopuolella olevana fyysisenä laitteena, tulot ja lähdöt ovat silloin loogisia: mikserin sisääntulo kytketään tietokoneen ulostuloon.
 
