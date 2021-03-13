@@ -38,6 +38,17 @@ Kun virtuaalimikserin ensimmäinen ulostulo `VoiceMeeter Output` on asetettu tal
 Tausta- ja muiden hälyäänien vuoksi mikrofonilähdön äänitasoa joudutaan yleensä pienentämään voimakkaasti. Ulostulossa äänitasoa kasvatetaan vastaavasti. Jotta järjestelmä-äänet eivät rikkoisi tärykalvoja, niiden tasoa on syytä laskea huomattavasti. Edellisessä kuvassa niitä vaimennettiin 100 %:sta 35%:in. Tämä asetus on syytä testata käytännössä, jotta järjestelmä äänet eivät olisi liian voimakkaita monitorointikuulokkeissa tai itse tallenteessa.
 
 # Tulojen ja lähtöjen käyttöönotto
+Virtuaalimikserin käyttöliittymä on jaettu ns. nauhoihin (strip). Seuraavassa kuvassa nauhoja on korostettu väreillä niiden käyttötarkoituksen mukaisesti:
+
+![Käyttöliittymän eri alueet](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Alueet.png)
+
+Fyysisten laitteiden tulot (1), virtuaalisten laitteiden tulot (2), Fyysisten ulostulojen määritykset (3) ja säädöt (4) sekä virtuaaliset lähdöt säätöineen (5).
+
+## Fyysiset laitteet
+Fyysisiä laitteita ovat mikrofonit ja ja äänikorttien Line In -tulot sekä kaiuttimet, kuulokkeet ja äänikorttien Line Out -lähdöt. Virtuaalimikserissä voi kuitenkin kytkeä virtuaalisia tuloja käyttämällä virtuaalikaapeleita. Niiden avulla voi esimerkiksi tehdä musiikkisovelluksesta, kuten Spotify-asiakkaasta oman äänilähteen.
+
+![Fyysisen laitteen asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/FyysinenLaiteAsetukset.png)
+
 Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siitä, mitä fyysisiä laitteita käytetään ja mitkä sovellukset vaativat virtuaalisten tulojen tai lähtöjen käyttämistä. Suunnitelman voi tehdä perinteisesti kynällä ja paperilla. Seuraavassa kuvassa on suunniteltu mikserin käyttämistä Teams-kokousten äänen laadun parantamiseen. Harmaalla värillä on piirretty Teams-sovelluksessa tarvittavat laitteet: mikrofoni ja kuulokkeet. Niiden fyysiset vastineet on piirretty ja kytketty mikserin liitäntöihin. Tarvittavat virtuaaliset kanavat on kytketty Teams-ohjelman äänituloihin ja -lähtöihin. 
 
 ![Suunnitelma tulojen ja lähtöjen käytöstä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Suunnitelma.png)
