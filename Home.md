@@ -44,12 +44,17 @@ Virtuaalimikserin käyttöliittymä on jaettu ns. nauhoihin (strip). Seuraavassa
 
 Fyysisten laitteiden tulot (1), virtuaalisten laitteiden tulot (2), fyysisten ulostulojen määritykset (3) ja säädöt (4) sekä virtuaaliset lähdöt säätöineen (5).
 
-## Fyysiset laitteet
+## Fyysiset tulot
 Fyysisiä laitteita ovat mikrofonit ja ja äänikorttien Line In -tulot sekä kaiuttimet, kuulokkeet ja äänikorttien Line Out -lähdöt. Virtuaalimikserissä voi kuitenkin kytkeä virtuaalisia tuloja käyttämällä virtuaalikaapeleita. Niiden avulla voi esimerkiksi tehdä musiikkisovelluksesta, kuten Spotify-asiakkaasta oman äänilähteen.
 
 ![Fyysisen laitteen asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/FyysinenLaiteAsetukset.png)
 
 Kanavalle (laitteelle) annettu nimi (1) voidaan määritellä hiiren 2-painikeella. Kanavaa käyttävän laitteen valinta (2). Mikrofonin äänen väriä, tehosteita ja stereovaikutelmaa voidaan säätää `IntelliPan`-kkunoista (3) siirtämällä hiirellä mikrofonia kuvaavaa neliötä. Tilaa vaihdetaan hiiren 2-painikkeella ja asetukset nollataan kaksoisklikkauksella. Kompressorin (4) avulla vähennetään voimakkaimpien äänten vahvistusta, mutta lisätään myös hiljaisempien äänten vahvistusta. Tämä tuo yleensä taustamelun ja kohinan esiin, joten säädin kannattaa yleensä jättää 0-asentoon. Gate (5) on eräänlainen automaattinen kohinasalpa, joka sulkee mikrofonin, kun äänenpaine laskee riittävän alas. Koska ohjelmassa ei ole mahdollista säätää sen reagointiaikoja (attack ja release), suurempien arvojen käyttäminen johtaa yleensä puheen alun häviämiseen. Mikrofonin tuottaman äänen tasoa voidaan tarkkailla pylväsnäytöstä ja säätää mikrofonin vahvistusta liukusäätimellä (fader Gain), kuten fyysisessä mikserissäkin (6). Painikkeilla `A1` - `A3` (7) mikrofonin ääni kytketään vastaaviin fyysisiin lähtöihin. `B1` ja `B2` painikkeet (8) kytkevät mikrofonin virtuaalisiin lähtöinin. `B1` on `VoiceMeeter VAIO` ja `B2` on `VoiceMeeter VAIO Aux`. Mikrofonin voi pakottaa yksikanavaiseksi `mono`-painikkeella, mykistää `Mute` tai pakottaa ainoaksi lähettäväksi laitteeksi `solo`-tomininnolla (9). Soolotoiminto edellyttää sitä, ettei muissa tuloissa ole `solo`-painiketta painettuna.
+
+## Virtuaaliset tulot
+Virtuaalisia tuloja ovat ohjelmista saatavat äänet, jotka tuodaan sisään kanavien `VoiceMeeter VAIO` ja `VoiceMeeter VAIO Aux` kautta. Virtuaalisten tulojen asetukset poikkeavat fyysisten laitteiden asetuksista. Ohjelma pystyy käsittelemään 6 kanavaista stereoääntä ja tuloissa on 3-portainen tasokorjain (ekvalisaattori).
+
+![Virtuaalikanvan asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Virtuaalikanava.png)
 
 Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siitä, mitä fyysisiä laitteita käytetään ja mitkä sovellukset vaativat virtuaalisten tulojen tai lähtöjen käyttämistä. Suunnitelman voi tehdä perinteisesti kynällä ja paperilla. Seuraavassa kuvassa on suunniteltu mikserin käyttämistä Teams-kokousten äänen laadun parantamiseen. Harmaalla värillä on piirretty Teams-sovelluksessa tarvittavat laitteet: mikrofoni ja kuulokkeet. Niiden fyysiset vastineet on piirretty ja kytketty mikserin liitäntöihin. Tarvittavat virtuaaliset kanavat on kytketty Teams-ohjelman äänituloihin ja -lähtöihin. 
 
