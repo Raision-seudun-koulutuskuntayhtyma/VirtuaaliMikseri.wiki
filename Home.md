@@ -73,6 +73,22 @@ Ennen tulojen ja lähtöjen määrittelemistä kannattaa tehdä suunnitelma siit
 
 ![Suunnitelma tulojen ja lähtöjen käytöstä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Suunnitelma.png)
 
+## Tulon määritteleminen
+
+![Fyysisen tulon määritteleminen](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/LaittenJaAjurinValinta.png)
+
+Uusi laite liitetään virtuaalimikseriin klikkaamalla laitteen nimi -riviä (1) ja valitsemalla avautuvasta valikosta laite sekä haluttu ajuri (2). Klikkaamalla otsiokkoa (3) hiiren 2-painikkeella tulolle voidaan antaa kuvaava nimi. Useimmilla laitteilla on käytössä 2 tai 3 eri ajurivaihtoehtoa. Uudehkolla ja tehokkaalla koneella suositeltava versio on yleensä `WDM`. Seuraavassa taulukossa eräitä yleisimpiä ajureita:
+
+| Lyhenne | Ajuri | Huomioitavaa |
+|---|---|---|
+WDM | Windows Driver Model | Viive yleensä alle 30 ms
+MME | Windows Multimedia API | Vanhempi ajuri, viive n. 100 ms
+KS | Direct Kernel Streming API | Erittäin alhainen viive, ei kaikissa laitteissa
+ASIO | Audio Stream Input/Output | Viive erittäin alhainen, VST-laitteiden käyttämä äänikorttiajuri
+
+
+
+
 # Äänen reitittäminen
 
 # Äänen säätäminen
