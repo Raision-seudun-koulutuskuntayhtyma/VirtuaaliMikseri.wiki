@@ -86,7 +86,12 @@ MME | Windows Multimedia API | Vanhempi ajuri, viive n. 100 ms
 KS | Direct Kernel Streming API | Erittäin alhainen viive, ei kaikissa laitteissa
 ASIO | Audio Stream Input/Output | Viive erittäin alhainen, VST-laitteiden käyttämä äänikorttiajuri
 
+Virtuaalisten tulojen osalta ainoa muutettava asetus on näytteistystaajuus (näytteiden määrä). Virtuaalikanavien yhteisen otsikon voi halutessaan muuttaa hiiren 2-painikkeella. Wiki-sivujen esimerkeissä se on Apps.
 
+## Lähtöjen määritteleminen
+Fyysiset lähdöt määritellään käyttämällä `Harware Out`-painikkeita `A1` - `A3` (1) ja valitsemalla laite ja ajuri (2). Ajuriksi kannattaa yleensä valita sama ajuri kuin mitä tuloissa on käyetty. Tämä ei kuitenkaan ole koko totuus. Vaativassa tuotantoympäristössä on syytä lukea VoiceMeeterin virallinen dokumentaatio.
+
+Virtuaalisia lähtöjä ei tarvitse määritellä. Riittää, että sovellus johon ääni halutaan lähettää määritellään käyttämään oikea virtuaalilähtöä (`B1` = `VoiceMeeter Output` ja 
 
 
 # Äänen reitittäminen
