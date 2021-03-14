@@ -91,12 +91,13 @@ Virtuaalisten tulojen osalta ainoa muutettava asetus on näytteistystaajuus (nä
 ## Lähtöjen määritteleminen
 Fyysiset lähdöt määritellään käyttämällä `Harware Out`-painikkeita `A1` - `A3` (1) ja valitsemalla laite ja ajuri (2). Ajuriksi kannattaa yleensä valita sama ajuri kuin mitä tuloissa on käyetty. Tämä ei kuitenkaan ole koko totuus. Vaativassa tuotantoympäristössä on syytä lukea VoiceMeeterin virallinen dokumentaatio.
 
-Virtuaalisia lähtöjä ei tarvitse määritellä. Riittää, että sovellus johon ääni halutaan lähettää määritellään käyttämään oikea virtuaalilähtöä (`B1` = `VoiceMeeter Output` ja 
+Virtuaalisia lähtöjä ei tarvitse määritellä. Riittää, että sovellus johon ääni halutaan lähettää määritellään käyttämään oikea virtuaalilähtöä (`B1` = `VoiceMeeter Output` ja `B2` = `VoiceMeeter Output Aux`.
 
+## Virtuaaliset kaapelit
+Virtuaaliset kaapelit mahdollistavat sovellusten kytkemisen suoraan fyysisiin tuloihin. Virtuaaliset kaapelit on ladattava erikseen. Yhden kaapelin voi ladata ilmaiseksi kokeilutarkoituksiin, mutta useammasta kaapelista on tehtävä lahjoitus ohjelmiston tekijöille. Lisäksi ostettavissa on `HIFI-cable`, joka on tarkoitettu esim. Dolby 5.1 audiota käyttävien laitteiden kytkemiseksi äänikortti tai muihin ASIO-liityntöihin virtuaalimikserin kautta. Wikisivujen esimerkeissä näitä kaapeleita tarvita.
 
 # Äänen reitittäminen
-
-# Äänen säätäminen
+Virtuaalimikserissä on käksi väylää (bus) `A`-väylässä ovat fyysisten laitteiden lähdöt. `B`-väylässä ovat puolestaan virtuaaliset äänilähdöt. Banana versiossa fyysisiä lähtöjä on 3 ja virtuaalisia 2. Tulot on varustettu painikkeilla `A1`, `A2` ja `A3`joiden avulla tulot kytketään fyysiin lähtöihin. Painikkeilla `B1` ja `B2` tulot saadaan kytkettyä vastaaviin virtuaalilähtöihin. Virtuaalimikserin asetuksissa on mahdollista lisäksi kierrättää ääni ulkoisen sovelluksen (VST Host) kautta. Ulkoisessa sovelluksessa ääntä esikäsitellään ennen sen tuloa tasosäätimelle. Tästä tarkmennin äänivirheiden korjaamista koskevalla Wiki-sivulla.
 
 # Virallinen dokumentaatio
 Perusasiat selviävät parhaiten [VoiceMeeter-manuaalista](https://vb-audio.com/Voicemeeter/Voicemeeter_UserManual.pdf), muiden versioiden manuaaleissa on pääsääntöisesti versioon liittyviä ohjeita. Versiokohtaiset manuaalit löytyvät lataussivuilta.
