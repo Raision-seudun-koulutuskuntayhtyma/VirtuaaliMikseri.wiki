@@ -1,3 +1,4 @@
+# Virtuaalimikseri
 ![VoiceMeeter-sovelluksen pääikkuna](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/voicemeeterpro.png)
 # Asentaminen
 Sovellus ladataan osoitteesta [https://vb-audio.com/Voicemeeter/](https://vb-audio.com/Voicemeeter/). Sivun yläosan välilehdiltä valitaan haluttu versio: perusverio `VoiceMeeter` soveltuu hyvin yksittäisen mikrofonin äänen korjaamiseen, `Banana`-version soveltuu esim. kokoustilan mikrofonin ja yhden tai kahden sovelluksen äänen säätämiseen ja `Potato`-versio on striimaajan tai videoiden tekijän työkalu. Järeämmät versiot sisältävät aina myös pienempien versioiden toiminnot ja käyttöliittymät. Latauksen jälkeen asennusohjelma suoritetaan järjestelmänvalvojan oikeuksin (Run as Administrator). Asennuksen jälkeen tietokone on käynnistettävä uudelleen, jotta ohjelmiston mukana tulevat laiteajurit saadaan käyttöön.
