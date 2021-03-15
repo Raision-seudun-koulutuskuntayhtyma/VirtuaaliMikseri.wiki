@@ -32,6 +32,8 @@ Midi-koskettimistoa koskevat kysymykset voi ohittaa, jolloin käytössä on tiet
 
 Ohjelmalle ilmoitetaan niiden hakemistojen polut, joista sen halutaan etsivän VST-laajennuksia. Kun asennat laajennuksia, niille luodaan yleensä oma kansio `Program Files`- (64 b) tai `Program Files (x86)`-hakemistoon (32b). Lisää kaikkien valmistajien kansiot `Add`-painikkeella (1).
 
+![VST-Liitännäisten lisäys ja kytkentä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile7.png)
 
+Asetusten määrittelyn jälkeen päästään luomaan uutta virtuaalista studiolaitteistoa. Cantabile kutsuu laitteistoa nimellä NewSong. Kuvaruudun vasemmassa reunassa näkyvät käytössä olevat laitteet (1), koneen ja ohjelman kuorimitustiedot (2). VST-liitännäisiä voidaan lisätä joko langoituspiiroksesta tai luettlonäkymästä (3). Ensimmäinen laite voidaan lisätä klikkaamalla +-merkkiä (4).
 
 
