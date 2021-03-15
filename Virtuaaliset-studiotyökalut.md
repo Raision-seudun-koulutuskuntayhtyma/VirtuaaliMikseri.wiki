@@ -20,10 +20,10 @@ Ikkunassa olevan painikkeen avulla pääsee katsomaan YouTube-videon, jonka kats
 
 ![Ääniajurin määritys](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile3.png)
 
-Ääniajuriksi valitaan, `Banana`-versiota käytettäessä `VoiceMeeter insert virtual ASIO`(1). Tämä ajuri mahdollistaa kytkeytymisen VoiceMeeter:n fyysisiin tuloihin. Näytteistystaajuuteen ja sen käyttämien puskureiden kokoon voi jättää oletusasetukset.
+Ääniajuriksi valitaan `Banana`-versiota käytettäessä `VoiceMeeter insert virtual ASIO`(1). Tämä ajuri mahdollistaa kytkeytymisen VoiceMeeter:n fyysisiin tuloihin. Näytteistystaajuuteen ja sen käyttämien puskureiden kokoon voi jättää oletusasetukset.
 
 ![Tulojen ja lähtöjen asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile4.png)
 
-
+Sovelluksen oletusasetuksissa on valmiiksi määriteltynä päämikrofoni `in: MainMicrophone` ja oletuskaiuttimet `out: Main Speakers (Default)` sekä metronomi (1). Ne on liitetty VoiceMeeter-laitetuloon 1. Jos mikrofoni on kytektty tähän tuloon, muutoksia ei tarvita. `IN#1` viittaa VoiceMeeterin `Harware Input 1`:en. Jos muita laitteita halutaan ottaa käyttöönn voi luoda uusia audioportteja `Add`-painikkeella (2). Niiden nimet voi keksiä vapaasti. Niiden tuloina (in) ja lähtöinä (out) on aina sama VoiceMeeter-laite, esim. `IN#2`, jos haluat tuoda ohjelmaan toisen laitetulon VoiceMeeteristä.
 
 
