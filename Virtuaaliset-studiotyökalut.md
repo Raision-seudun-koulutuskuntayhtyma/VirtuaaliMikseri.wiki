@@ -24,6 +24,14 @@ Ikkunassa olevan painikkeen avulla pääsee katsomaan YouTube-videon, jonka kats
 
 ![Tulojen ja lähtöjen asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile4.png)
 
-Sovelluksen oletusasetuksissa on valmiiksi määriteltynä päämikrofoni `in: MainMicrophone` ja oletuskaiuttimet `out: Main Speakers (Default)` sekä metronomi (1). Ne on liitetty VoiceMeeter-laitetuloon 1. Jos mikrofoni on kytektty tähän tuloon, muutoksia ei tarvita. `IN#1` viittaa VoiceMeeterin `Harware Input 1`:en. Jos muita laitteita halutaan ottaa käyttöönn voi luoda uusia audioportteja `Add`-painikkeella (2). Niiden nimet voi keksiä vapaasti. Niiden tuloina (in) ja lähtöinä (out) on aina sama VoiceMeeter-laite, esim. `IN#2`, jos haluat tuoda ohjelmaan toisen laitetulon VoiceMeeteristä.
+Sovelluksen oletusasetuksissa on valmiiksi määriteltynä päämikrofoni `in: MainMicrophone` ja oletuskaiuttimet `out: Main Speakers (Default)` sekä metronomi (1). Ne on liitetty VoiceMeeter-laitetuloon 1. Jos mikrofoni on kytektty tähän tuloon, muutoksia ei tarvita. `IN#1` viittaa VoiceMeeterin `Harware Input 1`:en. Jos muita laitteita halutaan ottaa käyttöönn voi luoda uusia audioportteja `Add`-painikkeella (2). Niiden nimet voi keksiä vapaasti. Niiden tuloina (in) ja lähtöinä (out) on aina sama VoiceMeeter-laite, esim. `IN#2`, kun haluat tuoda ohjelmaan toisen laitetulon VoiceMeeteristä.
+
+Midi-koskettimistoa koskevat kysymykset voi ohittaa, jolloin käytössä on tietokoneen kuvaruudulta käytettävä koskettimisto.
+
+![VST-laajennusten hakemistojen määritteleminen](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile6.png)
+
+Ohjelmalle ilmoitetaan niiden hakemistojen polut, joista sen halutaan etsivän VST-laajennuksia. Kun asennat laajennuksia, niille luodaan yleensä oma kansio `programfiles`- (64 b) tai `programfilesx86`-hakemistoon (32b). Lisää kaikkien valmistajien kansiot `Add`-painikkeella (1).
+
+
 
 
