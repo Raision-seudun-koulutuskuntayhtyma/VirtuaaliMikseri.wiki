@@ -12,4 +12,6 @@ Mikserin ulkopuolella tehdyn työn jälkeen äänitasot on saatu lähelle 0 dB t
 ![Lopulliset tasosäädöt mikserissä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/LopullisetTasos%C3%A4%C3%A4d%C3%B6t.png)
 
 ## Cantabile Lite
-Eräs suosituimmista ilmaisista VST-alustoista on Cantabile Lite. Sen voi ladata osoitteesta 
+Eräs suosituimmista ilmaisista VST-alustoista on Cantabile Lite. Sen voi ladata osoitteesta [https://www.cantabilesoftware.com/free-vst-host](https://www.cantabilesoftware.com/free-vst-host). Sovelluksen käyttö vaatii rekisteröitymisen, jonka voi tehdä ohjelman lautauksen yhteydessä. Sovelluksen valmistaja lähettää sähköpostiin avainkoodin, jolla ohjelma aktivoidaan asennuksen yheydessä. Itse asennus on varsin suoraviivainen, mutta käyttöönottovaiheessa on tehtävä joitakin asetuksia: 
+
+![Asennusvaihtoehdot](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile1.png)
