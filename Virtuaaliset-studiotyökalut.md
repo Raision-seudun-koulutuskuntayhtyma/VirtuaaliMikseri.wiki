@@ -30,7 +30,7 @@ Midi-koskettimistoa koskevat kysymykset voi ohittaa, jolloin käytössä on tiet
 
 ![VST-laajennusten hakemistojen määritteleminen](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile6.png)
 
-Ohjelmalle ilmoitetaan niiden hakemistojen polut, joista sen halutaan etsivän VST-laajennuksia. Kun asennat laajennuksia, niille luodaan yleensä oma kansio `programfiles`- (64 b) tai `programfilesx86`-hakemistoon (32b). Lisää kaikkien valmistajien kansiot `Add`-painikkeella (1).
+Ohjelmalle ilmoitetaan niiden hakemistojen polut, joista sen halutaan etsivän VST-laajennuksia. Kun asennat laajennuksia, niille luodaan yleensä oma kansio `Program Files`- (64 b) tai `Program Files (x86)`-hakemistoon (32b). Lisää kaikkien valmistajien kansiot `Add`-painikkeella (1).
 
 
 
