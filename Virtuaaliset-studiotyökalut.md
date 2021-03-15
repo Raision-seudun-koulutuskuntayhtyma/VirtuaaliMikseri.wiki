@@ -15,3 +15,11 @@ Mikserin ulkopuolella tehdyn työn jälkeen äänitasot on saatu lähelle 0 dB t
 Eräs suosituimmista ilmaisista VST-alustoista on Cantabile Lite. Sen voi ladata osoitteesta [https://www.cantabilesoftware.com/free-vst-host](https://www.cantabilesoftware.com/free-vst-host). Sovelluksen käyttö vaatii rekisteröitymisen, jonka voi tehdä ohjelman lautauksen yhteydessä. Sovelluksen valmistaja lähettää sähköpostiin avainkoodin, jolla ohjelma aktivoidaan asennuksen yheydessä. Itse asennus on varsin suoraviivainen, mutta käyttöönottovaiheessa on tehtävä joitakin asetuksia: 
 
 ![Asennusvaihtoehdot](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile1.png)
+
+Ikkunassa olevan painikkeen avulla pääsee katsomaan YouTube-videon, jonka katsomalla pääsee sisälle ohjelman tärkeimpiin toimintoihin ja käsitteisiin. Seuraavassa vaiheessa tehdään ehkä tärkein `VoiceMeeter`-sovellukseen liittyvä asetus: määritellään käytettävä ääniajuri.
+
+![Ääniajurin määritys](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile3.png)
+
+Ääniajuriksi valitaan, `Banana`-versiota käytettäessä `VoiceMeeter insert virtual ASIO`. Tämä ajuri mahdollistaa kytkeytymisen VoiceMeeter:n fyysisiin tuloihin.
+
+
