@@ -20,6 +20,10 @@ Ikkunassa olevan painikkeen avulla pääsee katsomaan YouTube-videon, jonka kats
 
 ![Ääniajurin määritys](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile3.png)
 
-Ääniajuriksi valitaan, `Banana`-versiota käytettäessä `VoiceMeeter insert virtual ASIO`. Tämä ajuri mahdollistaa kytkeytymisen VoiceMeeter:n fyysisiin tuloihin.
+Ääniajuriksi valitaan, `Banana`-versiota käytettäessä `VoiceMeeter insert virtual ASIO`(1). Tämä ajuri mahdollistaa kytkeytymisen VoiceMeeter:n fyysisiin tuloihin. Näytteistystaajuuteen ja sen käyttämien puskureiden kokoon voi jättää oletusasetukset.
+
+![Tulojen ja lähtöjen asetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Cantabile4.png)
+
+
 
 
