@@ -36,4 +36,10 @@ Ohjelmalle ilmoitetaan niiden hakemistojen polut, joista sen halutaan etsivän V
 
 Asetusten määrittelyn jälkeen päästään luomaan uutta virtuaalista studiolaitteistoa. Cantabile kutsuu laitteistoa nimellä NewSong. Kuvaruudun vasemmassa reunassa näkyvät käytössä olevat laitteet (1), koneen ja ohjelman kuorimitustiedot (2). VST-liitännäisiä voidaan lisätä joko langoituspiiroksesta tai luettlonäkymästä (3). Ensimmäinen laite voidaan lisätä klikkaamalla +-merkkiä (4).
 
+![VST-liitänäiset langoituspiirroksessa](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/H%C3%A4iri%C3%B6npoistonLis%C3%A4ys.png)
+
+Piirrokseen voidaan lisätä uusia liitännäisiä hiiren 2-painikkeella. Laitteet ja komponentit kytektään toisiinsa vetämällä viivoja hiirellä. Kuvassa Mikrofoni on kytketty ensin `reafir_standalone`-suodattimen sisääntuloon `Stereo In`. Suodattimen ulostulo `Stereo Out` on puolestaan kytketty `TDR Nova`-taajuuskorjaimen sisääntuloon. Taajuuskorjaimen ulostulo puolestaan on kytetty kaiutinliitäntään, josta se menee takaisin VoiceMeeter-sovellukseen.
+
+
+
 
