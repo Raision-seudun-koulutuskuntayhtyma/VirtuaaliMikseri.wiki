@@ -91,7 +91,11 @@ Virtuaalisten tulojen osalta ainoa muutettava asetus on näytteistystaajuus (nä
 ## Lähtöjen määritteleminen
 Fyysiset lähdöt määritellään käyttämällä `Harware Out`-painikkeita `A1` - `A3` (1) ja valitsemalla laite ja ajuri (2). Ajuriksi kannattaa yleensä valita sama ajuri kuin mitä tuloissa on käyetty. Tämä ei kuitenkaan ole koko totuus. Vaativassa tuotantoympäristössä on syytä lukea VoiceMeeterin virallinen dokumentaatio.
 
-Virtuaalisia lähtöjä ei tarvitse määritellä. Riittää, että sovellus johon ääni halutaan lähettää määritellään käyttämään oikea virtuaalilähtöä (`B1` = `VoiceMeeter Output` ja `B2` = `VoiceMeeter Output Aux`.
+Virtuaalisia lähtöjä ei tarvitse määritellä. Riittää, että sovellus johon ääni halutaan lähettää määritellään käyttämään oikea virtuaalilähtöä (`B1` = `VoiceMeeter Output` ja `B2` = `VoiceMeeter Output Aux`).
+
+Ääntä käyttävissä sovelluksissa on yleensä omat asetukset, joiden avulla valitaan oikea äänilaite. Seuraavassa kuvassa on Teams-sovelluksen äänilaitteiden asetukset:
+
+![Teams-ääniasetukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/TeamsAsetukset.png)
 
 ## Virtuaaliset kaapelit
 Virtuaaliset kaapelit mahdollistavat sovellusten kytkemisen suoraan fyysisiin tuloihin. Virtuaaliset kaapelit on ladattava erikseen. Yhden kaapelin voi ladata ilmaiseksi kokeilutarkoituksiin, mutta useammasta kaapelista on tehtävä lahjoitus ohjelmiston tekijöille. Lisäksi ostettavissa on `HIFI-cable`, joka on tarkoitettu esim. Dolby 5.1 audiota käyttävien laitteiden kytkemiseksi äänikortti tai muihin ASIO-liityntöihin virtuaalimikserin kautta. Wikisivujen esimerkeissä näitä kaapeleita tarvita.
