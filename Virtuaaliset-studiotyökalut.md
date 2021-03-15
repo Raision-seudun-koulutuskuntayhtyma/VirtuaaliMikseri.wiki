@@ -11,6 +11,11 @@ Mikserin ulkopuolella tehdyn työn jälkeen äänitasot on saatu lähelle 0 dB t
 
 ![Lopulliset tasosäädöt mikserissä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/LopullisetTasos%C3%A4%C3%A4d%C3%B6t.png)
 
+## Valmistelevat työt virtuaalimikserissä
+Jotta mikseriin syötettyä signaalia voitaisiin muokata ulkoisessa sovelluksessa, yhteys tulon ja siihen liittyvien säätöjen välillä on katkaistava. Katkaisu mahdollistaa ulkoisen ohjelmiston kytkemisen tähän väliin. Toiminto tehdään virtuaalimikserin `Menu`-painikkeella. Avautuvasta valikosta siirrytään asetuksiin `System settings / Options`. Tämän jälkeen aktivoidaan `PRE-Fader inputs` klikkaamalla halutun tulon molempia stereokanavia.
+
+![Yhteyden katkaiseminen tulon ja säätimien väliltä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Katkaisu.png)
+
 ## Cantabile Lite
 Eräs suosituimmista ilmaisista VST-alustoista on Cantabile Lite. Sen voi ladata osoitteesta [https://www.cantabilesoftware.com/free-vst-host](https://www.cantabilesoftware.com/free-vst-host). Sovelluksen käyttö vaatii rekisteröitymisen, jonka voi tehdä ohjelman lautauksen yhteydessä. Sovelluksen valmistaja lähettää sähköpostiin avainkoodin, jolla ohjelma aktivoidaan asennuksen yheydessä. Itse asennus on varsin suoraviivainen, mutta käyttöönottovaiheessa on tehtävä joitakin asetuksia: 
 
@@ -38,7 +43,9 @@ Asetusten määrittelyn jälkeen päästään luomaan uutta virtuaalista studiol
 
 ![VST-liitänäiset langoituspiirroksessa](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/H%C3%A4iri%C3%B6npoistonLis%C3%A4ys.png)
 
-Piirrokseen voidaan lisätä uusia liitännäisiä hiiren 2-painikkeella. Laitteet ja komponentit kytektään toisiinsa vetämällä viivoja hiirellä. Kuvassa Mikrofoni on kytketty ensin `reafir_standalone`-suodattimen sisääntuloon `Stereo In`. Suodattimen ulostulo `Stereo Out` on puolestaan kytketty `TDR Nova`-taajuuskorjaimen sisääntuloon. Taajuuskorjaimen ulostulo puolestaan on kytetty kaiutinliitäntään, josta se menee takaisin VoiceMeeter-sovellukseen.
+Piirrokseen voidaan lisätä uusia liitännäisiä hiiren 2-painikkeella. Laitteet ja komponentit kytektään toisiinsa vetämällä viivoja hiirellä. Kuvassa Mikrofoni on kytketty ensin `reafir_standalone`-suodattimen sisääntuloon `Stereo In`. Suodattimen ulostulo `Stereo Out` on puolestaan kytketty `TDR Nova`-taajuuskorjaimen sisääntuloon. Taajuuskorjaimen ulostulo puolestaan on kytetty kaiutinliitäntään, josta se menee takaisin VoiceMeeter-sovellukseen. Klikkaamalla liitännäisen nimeä saadaan avattua sen käyttöliittymä:
+
+![Liitännäisen käyttöliittymä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/LeikattuTaustamelu.png)
 
 
 
