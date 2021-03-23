@@ -20,7 +20,7 @@ Mikrofonin ja puhujan välinen etäisyys vaikuttaa ratkaisevasti äänen laatuun
 
 ![Mikrofonin sivusuuntaiset vaikutukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Sivusuunta.png)
 
-Jos mikrofoni poimii runsaasti voimakkaita konsonantteja tai S-kirjainten suhinaa, se kannattaa sijoittaa n. 45 astetta sivuun. Mikrofoni voidaan myös varustaan ns. Pop filtterillä, joka on ohuesta verkosta tai kankaasta tehty fyysinen este ääniaalloille puhujan ja mikrofonin välissä. 
+Jos mikrofoni poimii runsaasti voimakkaita konsonantteja tai S-kirjainten suhinaa, se kannattaa sijoittaa n. 45 astetta sivuun. Mikrofoni voidaan myös varustaan ns. Pop filtterillä, joka on ohuesta verkosta tai kankaasta tehty fyysinen este ääniaalloille puhujan ja mikrofonin välissä. Jos mikrofonin sijoittelulla ja perus tasosäädöillä ei saada korjattua ongelmaa, käytetään taajuuskorjainten ja sähköisten suodattimien tarjoamia mahdollisuuksia.
 
 ![Mikrofonin pystysuuntaiset säädöt](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Pystysuunta.png)
 
