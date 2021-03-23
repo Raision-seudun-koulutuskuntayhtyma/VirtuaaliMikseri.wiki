@@ -4,7 +4,7 @@ Nauhoitetussa äänessä on mikrofonista, ympäristöstä sekä itse ihmisääne
 ## Ympäristö
 Äänitysympäristössä on usein sekä hälyääniä että tilan akustiikasta johtuvia heijastuksia ja kaikuja. Ensimmäinen tehtävä on kuunnella mikrofonin ääntä hyvälaatuisilla monitorointikuulokkeilla. Johdollisia, ihmisäänen tarkkailuun soveltuvia ns. studiokuulokkeita saa myös kohtuuhintaan. Kännykän pienet kuulokkeet eivät enää välttämättä toista hiljaisimpia ja matalimpia hälyääniä.
 
-![Ympärisön tuottamia hälyääniä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Halyaanet.png)
+![Ympäristön tuottamia hälyääniä](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Halyaanet.png)
 
 Striimauksessa ja videoneuvotteluissa tietokoneen itsensä tuottamat äänet ovat yleensä kaikkein voimakkaimpia. Näppäinäänet, hiiren painikkeiden ja tietokoneen tuulettimen äänet eivät saisi, ainakaan häiritsevässä määrin, kuulua nauhoitteessa. Näitä ääniä voidaan pienentää alentamalla mikrofonin vahvistusta ja suuntaamalla mikrofoni siten, että sen suuntakuvio osoittaa hälyäänilähteistä poispäin. Mikrofonikaapelit saattava myös toimia häiriöitä vastaanottavana antennina. Äänityspaikalla muiden sähkölaitteiden aiheuttamia häiriöitä voidaan vähentää vetämällä johdot toista reittiä ja käyttämällä kunnollisia liittimiä ja hyvälaatuisia kaapeleita. Verkkotaajuiset häiriöt eli ns. brummi voidaan myös poistaa jälkikäsittelyssä tai nauhoituksen aikana käyttämällä häiriön poistoon sopivaa suodatinta tai leikkaamalla 50 Hz taajuuskaista pois taajuuskorjaimella. 
 
@@ -14,7 +14,7 @@ Striimauksessa ja videoneuvotteluissa tietokoneen itsensä tuottamat äänet ova
 
 ![Puhujan etäisyys mikrofoniin](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Mikrofoniet%C3%A4isyys.png)
 
-Mikrofonin ja puhujan välinen etäisyys vaikuttaa ratkaisevasti äänen laatuun. Kun mikrofoni on lähellä puhujaa, sen vahvistusta voidaan pienentää, jolloin taustan äänet on helpompi häivyttää kuulumattomiin. Liian lähelle tuotu mikrofoni taas nappaa hengitysäänet ja äänen virheet, kuten ei toivotun voimakkaat konsonantit (esim. P ja B) sihahdukset (korostuneet S-kirjaimet). Mikrofonin sijoitteluun vaikuttaa olennaisesti mikrofonin tyyppi. Kondensaattorimikrofonit ovat herkkiä ja ne voidaan sijoittaa kauemmaksi puhujasta ja pois videokuvasta. Dynaamiset mikrofonit eivät ole aivan yhtä herkkiä, jolloin ne eivät myöskaa ota taustan hälyääniä. Riittävän äänenpaineen aikaansaamiseksi ne on tuota hyvin lähelle puhujaa.
+Mikrofonin ja puhujan välinen etäisyys vaikuttaa ratkaisevasti äänen laatuun. Kun mikrofoni on lähellä puhujaa, sen vahvistusta voidaan pienentää, jolloin taustan äänet on helpompi häivyttää kuulumattomiin. Liian lähelle tuotu mikrofoni taas nappaa hengitysäänet ja äänen virheet, kuten ei-toivotun voimakkaat konsonantit (esim. P ja B) sihahdukset (korostuneet S-kirjaimet). Mikrofonin sijoitteluun vaikuttaa olennaisesti mikrofonin tyyppi. Kondensaattorimikrofonit ovat herkkiä ja ne voidaan sijoittaa kauemmaksi puhujasta ja pois videokuvasta. Dynaamiset mikrofonit eivät ole aivan yhtä herkkiä, jolloin ne eivät myöskään ota taustan hälyääniä. Riittävän äänenpaineen aikaansaamiseksi ne on tuota hyvin lähelle puhujaa.
 
 ![Mikrofonin sivusuuntaiset vaikutukset](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Sivusuunta.png)
 
