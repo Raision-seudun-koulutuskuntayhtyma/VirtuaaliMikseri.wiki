@@ -10,6 +10,8 @@ Striimauksessa ja videoneuvotteluissa tietokoneen itsensä tuottamat äänet ova
 
 ![Rakenteiden aiheuttamia heijastumia](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Heijastukset.png)
 
+Äänitysstudiot ovat tilavuudeltaan suuria ja siellä käytetään kaikua pienentäviä materiaaleja ja rakenteita. Kotona tai toimistotiloissa mikrofonin ääneen sekoittuu eri pinnoista tulevia ääniheijastuksia. Ne huonontavat äänen laatua. Monissa äänitystä käsittelevissä ohjeissa käytetään termiä muddy voice tai box effect kuvaamaan ei-toivottujen heijastusten pilaamaa ääntä. Kaikujen vaikutusta voi yrittää vähentää puhumalla lähempänä mikrofonia. Kaikuja voi vähentää käyttämällä tekstiilejä ja pehmeitä huonekaluja. Nämä keinotkaan eivät yleensä riitä, vaan kaiun aiheuttamia virheitä joudutaan poistamaan sähköisesti taajuuskorjainten avulla.
+ 
 ## Mikrofonin käyttö
 
 ![Puhujan etäisyys mikrofoniin](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Mikrofoniet%C3%A4isyys.png)
