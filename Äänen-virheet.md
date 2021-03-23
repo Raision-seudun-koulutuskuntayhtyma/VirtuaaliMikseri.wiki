@@ -24,6 +24,8 @@ Jos mikrofoni poimii runsaasti voimakkaita konsonantteja tai S-kirjainten suhina
 
 ![Mikrofonin pystysuuntaiset säädöt](https://github.com/Raision-seudun-koulutuskuntayhtyma/VirtuaaliMikseri/blob/main/Docs/Pictures/Pystysuunta.png)
 
+Tähän juttua nenä-äänistä, rintaäänestä ja hengitysäänistä
+
 ## Äänilähteet
 
 
